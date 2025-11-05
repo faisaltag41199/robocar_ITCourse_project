@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<header>
+<link rel="stylesheet" type="text/css" href="project2.css">
+<title>Call Support</title>
+</header>
+<body>
+<form action="" method="post">
+Your name
+</br>
+<input type="text" name="your name" value="Enter your name"/>
+</br>
+Your email
+</br>
+<input type="text" name="your email" value="Enter your email"/>
+</br>
+your problem
+</br>
+<input type="text" name="your problem" value="enter your problem"/>
+</br>
+<input type="submit" value="submit your problem"/>
+</html>

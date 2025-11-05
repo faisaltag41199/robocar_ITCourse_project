@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>RB 218f</title>
+</head>
+<body style="background-color: grey">
+
+<link rel="stylesheet" type="text/css" href="navbar.css">
+
+
+
+<div class="navbar">
+
+<form action="" method="post" class="src">
+<input type="text" name="search" value="" class="sear">
+<button> search </button>
+</form>
+<a href="file:///C:/Users/PC/Desktop/Robo%20car/home/home.html">
+<img src="robot.png" class="logo" height="9px" width="25px">
+</a>
+
+    
+   <ul class="menu">
+<li><a href="file:///C:/Users/PC/Desktop/Robo%20car/home/MODEL/model.html">Models</a></li>
+<li><a href="file:///C:/Users/PC/Desktop/Robo%20car/home/about/about.html">About us</a></li>
+<li><a href="file:///C:/Users/PC/Desktop/Robo%20car/home/contact%20us/contact%20us.html">Contact us</a></li>
+
+</ul>
+ 
+
+</div>
+
+<div class="w3-content w3-display-container">
+  <img class="mySlides" src="218f1.jpg" style="width:65%">
+  <img class="mySlides" src="218f2.jpg" style="width:65%">
+  <img class="mySlides" src="218f3.jpg" style="width:65%">
+
+  <button class="w3-button w3-black w3-display-left" onclick="plusDivs(-1)">&#10094;</button>
+  <button class="w3-button w3-black w3-display-right" onclick="plusDivs(1)">&#10095;</button>
+</div>
+
+
+<table class="table-fill">
+<thead>
+<tr>
+<th class="text-left">type 
+</th>
+<th class="text-left">description</th>
+</tr>
+</thead>
+<tbody class="table-hover">
+<tr>
+<td class="text-left">MODEL</td>
+<td class="text-left">RB 218F</td>
+</tr>
+<tr>
+<td class="text-left">PRICE</td>
+<td class="text-left">100K$</td>
+</tr>
+<tr>
+<td class="text-left">AI SYSTEM</td>
+<td class="text-left">florinza 2.2.2</td>
+</tr>
+<tr>
+<td class="text-left">SPEED</td>
+<td class="text-left">400km/h</td>
+</tr>
+<tr>
+<td class="text-left">ENGINE POWER</td>
+<td class="text-left">250 H</td>
+</tr>
+<tr>
+<td class="text-left">ENGINE CAPACTIY</td>
+<td class="text-left">3000 CC</td>
+</tr>
+<tr>
+<td class="text-left">BATTERY LONG</td>
+<td class="text-left">3 DAYS</td>
+</tr>
+<tr>
+<td class="text-left">BATTERY TYPE</td>
+<td class="text-left">ROBOFUL</td>
+</tr>
+</tbody>
+</table>
+
+
+<script>
+var slideIndex = 1;
+showDivs(slideIndex);
+
+function plusDivs(n) {
+  showDivs(slideIndex += n);
+}
+
+function showDivs(n) {
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+  if (n > x.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = x.length}
+  for (i = 0; i < x.length; i++) {
+     x[i].style.display = "none";  
+  }
+  x[slideIndex-1].style.display = "block";  
+}
+</script>
+</body>
+</html>

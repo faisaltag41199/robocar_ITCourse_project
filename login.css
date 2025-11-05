@@ -1,0 +1,134 @@
+body{
+	 margin: 0 auto ;
+	 background-image: url(background.jpg);
+	 background-size: 100%;
+
+
+
+
+}
+
+.logo{
+
+
+	margin:10px ;
+	height:30px;
+
+
+}
+.navbar{
+
+background-color: #1a1a1a;
+
+}
+
+
+.menu {
+  
+ float:right;
+ list-style:none;
+ margin-left:10px;
+ margin-top:10px;
+
+
+
+}
+.menu li{
+ display:inline-block;
+margin:10px 5px;
+}
+
+.menu li a{
+
+text-decoration: none;
+color: #ffffff;
+padding:5px  10px ;
+
+}
+
+.menu li a:hover {
+	background:#ffe6e6;
+    transition: .4s;
+    color:#1a1a1a;
+
+}
+
+.src{
+
+	margin-top:20px;
+	float:right;
+    margin-right:30px;
+    margin-left:10px;
+
+}
+
+
+.sear{ 
+	box-sizing: 10px;
+border:1px solid #ffffff ;
+font-size: 15px;
+background-color:#989595;
+                         
+}
+ 
+button{
+
+color:#ffffff ;
+border:2px solid #EFC514;
+background-color:#EFC514;
+
+}
+
+button:hover{
+
+color:#EFC514 ;
+border:2px solid #ffffff;
+background-color:#ffffff
+
+}
+
+
+.container{
+
+	width:420px;
+	height:400px;
+	text-align: center;
+	background-color: #1C1F22 ;
+	border-radius:4px ;
+	margin: 0 auto;
+	margin-top:70px;
+
+}
+
+.container img{
+
+	width:120px;
+	height:120px;
+	margin-top:30px;
+	margin-bottom:30px;
+}
+
+input{
+height: 25px;
+width:200px;
+font-size:15px;
+margin-bottom:20px; 
+padding-left: 30px;
+}
+
+.login-btn {
+padding-left:11px; 
+width:67px;
+color:#1C1F22 ;
+border:none;
+background-color:#EFC514;
+margin-top: 10px; 
+
+
+}
+
+#fopass{
+text-decoration: none;
+color: #ffffff;  
+ 
+}

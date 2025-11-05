@@ -1,0 +1,111 @@
+body{
+margin:0px;
+background-image:url(vxo3vXZofjK7iIrjv3CC813994783.jpg);
+background-size:cover;
+background-position: center center;
+position:relative;
+top:0;
+bottom:0;
+height:100vh;
+z-index:-10;
+}
+table,td{
+border: 5px solid grey;
+margin-left:40%;
+margin-right:60;
+margin-top:200px;
+border-collapse:collapse;
+}
+table{
+width:40%;
+height:40%;
+}
+td{
+width:70%;
+height:70%;
+}
+
+
+.logo{
+
+
+	margin:10px ;
+	height:30px;
+
+
+}
+.navbar{
+
+background-color: #1a1a1a;
+
+}
+
+
+.menu {
+  
+ float:right;
+ list-style:none;
+ margin-left:10px;
+ margin-top:10px;
+
+
+
+}
+.menu li{
+ display:inline-block;
+margin:10px 5px;
+}
+
+.menu li a{
+
+text-decoration: none;
+color: #ffffff;
+padding:5px  10px ;
+
+
+
+
+
+
+}
+
+.menu li a:hover {
+	background:#ffe6e6;
+    transition: .4s;
+    color:#1a1a1a;
+
+}
+
+.src{
+
+	margin-top:20px;
+	float:right;
+    margin-right:30px;
+    margin-left:10px;
+
+}
+
+
+.sear{ 
+	box-sizing: 10px;
+border:1px solid #ffffff ;
+font-size: 15px;
+background-color:#989595;
+                         
+}
+ 
+button{
+
+color:#ffffff ;
+border:2px solid #EFC514;
+background-color:#EFC514
+
+}
+
+button:hover{
+
+color:#EFC514 ;
+border:2px solid #ffffff;
+background-color:#ffffff
+
+}

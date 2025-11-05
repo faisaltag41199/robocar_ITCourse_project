@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> Log In  </title>
+</head>
+<link rel="stylesheet" type="text/css" href="login.css">
+<body>
+
+
+<div class="navbar">
+
+<form action="" method="post" class="src">
+<input type="text" name="search" value="" class="sear">
+<button> search </button>
+</form>
+<a href="home.html">
+<img src="robot.png" class="logo" height="9px" width="25px">
+</a>
+
+    
+<ul class="menu">
+<li><a href="MODEL/model.html">Models</a></li>
+<li><a href="about/about.html">About us</a></li>
+<li><a href="contactus/contactus.html">Contact us</a></li>
+</ul>
+ 
+
+</div>
+<div class="container">
+<img src="login.png">
+<form onsubmit="return validateLogin()">
+<div class="input-form">
+<input id = "emailInput" type="text"  name="email" placeholder="Enter email">
+</div>
+<div class="input-form" >
+<input id = "passInput" type="password" name="password" placeholder="Enter password">
+</div>
+
+<div id="errorMsg" style="color:yellow;"></div>
+
+<input  class="login-btn" type="submit" name="logbutton" value="LOGIN"  >	
+<p><a href="" id="fopass">forget password ? </a> </p>
+</form>
+</div>
+
+<script src="scripts/login.js"> </script>
+
+</body>
+</html>
